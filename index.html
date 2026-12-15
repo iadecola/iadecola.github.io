@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080f20">
+  <title>Iadecola Group | Penn State Physics</title>
+  <meta name="description" content="Thomas Iadecola’s condensed matter theory group at Penn State studies quantum many-body dynamics, adaptive quantum circuits, quantum simulation, and topological phases of matter.">
+  <link rel="icon" href="assets/sector-icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader-normal-400.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/newsreader-italic-400.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/rydberg-automaton.svg" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="navigation.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <a href="#research" class="skip">Skip to research</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="papers" viewBox="0 0 24 24"><path d="M12 6.5c-2.6-1.7-6.2-2.2-10-1.6v14c4-.7 7.4-.2 10 1.3 2.6-1.5 6-2 10-1.3v-14c-3.8-.6-7.4-.1-10 1.6Zm0 0v13.7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V4a1 1 0 0 1 1-1h5m6 0h5a1 1 0 0 1 1 1v5m0 6v5a1 1 0 0 1-1 1h-5m-6 0H4a1 1 0 0 1-1-1v-5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  </svg>
+  <header class="masthead">
+    <div class="width">
+      <div class="bar">
+        <a class="brand" href="#top"><img src="assets/sector.svg" width="44" height="44" alt="">Iadecola Group</a>
+        <button type="button" class="menu-toggle" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+        <nav id="navigation" aria-label="Main">
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="people/">People</a>
+          <a href="#about">About</a>
+        </nav>
+      </div>
+      <div class="hero">
+        <div class="intro">
+          <div class="eyebrow">Penn State Department of Physics</div>
+          <h1>Quantum matter<br><em>out of equilibrium</em></h1>
+          <p>Our group uses theory and computation to study how interacting quantum systems store information and how we can control their dynamics.</p>
+        </div>
+        <img class="automaton" src="assets/rydberg-automaton.svg" width="1000" height="700" alt="Space-time pattern of a Rydberg cellular automaton on a 35-site chain. Time runs from left to right." fetchpriority="high">
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="research" class="width section" aria-labelledby="research-title">
+      <h2 id="research-title">Research themes</h2>
+      <div class="themes">
+        <article>
+          <button class="illustration" type="button" aria-label="Enlarge the many-body dynamics figure" data-image="memory" aria-haspopup="dialog">
+            <img src="assets/memory.webp" alt="Magnetization over time in a 24-site spin chain, with alternating stripes persisting at late times." width="3118" height="1731">
+            <span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+          </button>
+          <h3>Many-body dynamics</h3>
+          <p>We study how isolated quantum systems approach thermal equilibrium and why some never do. A central question is how much information about the initial state remains accessible to local measurements.</p>
+          <a class="read" href="#papers-memory"><svg class="icon" aria-hidden="true"><use href="#papers"/></svg> View papers<span class="sr"> on many-body dynamics</span></a>
+        </article>
+        <article>
+          <button class="illustration" type="button" aria-label="Enlarge the figure for adaptive quantum circuits" data-image="feedback" aria-haspopup="dialog">
+            <img src="assets/feedback.webp" alt="Three space-time plots of entanglement at increasing rates of feedback." width="776" height="509">
+            <span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+          </button>
+          <h3>Adaptive quantum circuits</h3>
+          <p>In an adaptive circuit, measurement outcomes guide what the circuit does next. We study when this feedback can steer a many-body system toward a desired state and how it shapes entanglement.</p>
+          <a class="read" href="#papers-feedback"><svg class="icon" aria-hidden="true"><use href="#papers"/></svg> View papers<span class="sr"> on adaptive quantum circuits</span></a>
+        </article>
+        <article>
+          <button class="illustration" type="button" aria-label="Enlarge the quantum simulation figure" data-image="simulation" aria-haspopup="dialog">
+            <img src="assets/simulation.webp" alt="A chain of 100 qubits highlighted on a superconducting quantum processor." width="934" height="510">
+            <span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+          </button>
+          <h3>Quantum simulation</h3>
+          <p>We develop algorithms to study quantum systems that are difficult to simulate on classical computers. We work with experimentalists to test how reliably noisy quantum processors can prepare many-body states and reproduce their dynamics.</p>
+          <a class="read" href="#papers-simulation"><svg class="icon" aria-hidden="true"><use href="#papers"/></svg> View papers<span class="sr"> on quantum simulation</span></a>
+        </article>
+        <article>
+          <button class="illustration" type="button" aria-label="Enlarge the topological matter figure" data-image="topology" aria-haspopup="dialog">
+            <img src="assets/topology.webp" alt="Light concentrated at the cores of two vortices in a photonic waveguide array." width="1060" height="483">
+            <span><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+          </button>
+          <h3>Topological matter</h3>
+          <p>The global structure of a quantum state can make certain physical properties insensitive to local disturbances. We study how this protection arises and how to realize topological phases in real and synthetic quantum matter.</p>
+          <a class="read" href="#papers-topology"><svg class="icon" aria-hidden="true"><use href="#papers"/></svg> View papers<span class="sr"> on topological matter</span></a>
+        </article>
+      </div>
+    </section>
+    <section id="publications" class="publication-section section" aria-labelledby="publication-title">
+      <div class="width">
+        <div class="section-top">
+          <h2 id="publication-title" tabindex="-1">Selected publications</h2>
+          <a class="text-link" href="https://arxiv.org/a/iadecola_t_1.html" target="_blank" rel="noopener">All papers on arXiv</a>
+        </div>
+        <div class="topics" aria-label="Filter papers by research theme" role="group" hidden>
+          <button aria-pressed="true" aria-controls="papers-memory" type="button">Many-body dynamics</button>
+          <button aria-pressed="false" aria-controls="papers-feedback" type="button">Adaptive quantum circuits</button>
+          <button aria-pressed="false" aria-controls="papers-simulation" type="button">Quantum simulation</button>
+          <button aria-pressed="false" aria-controls="papers-topology" type="button">Topological matter</button>
+        </div>
+        <div class="bibliography" aria-live="polite">
+          <section class="papers" id="papers-memory" aria-label="Many-body dynamics papers">
+            <h3>Many-body dynamics</h3>
+            <ul>
+              <li>
+                <span class="year">2019</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.1103/PhysRevLett.123.147201" target="_blank" rel="noopener">Weak Ergodicity Breaking and Quantum Many-Body Scars in Spin-1 <i>XY</i> Magnets</a>
+                  <span>M. Schecter, <b>T. Iadecola</b></span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Physical Review Letters <b>123</b>, 147201</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/1906.10131" target="_blank" rel="noopener">arXiv:1906.10131</a>
+                </div>
+              </li>
+              <li>
+                <span class="year">2020</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.1103/PhysRevLett.124.207602" target="_blank" rel="noopener">Hilbert-Space Fragmentation from Strict Confinement</a>
+                  <span>Z.-C. Yang, F. Liu, A. V. Gorshkov, <b>T. Iadecola</b></span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Physical Review Letters <b>124</b>, 207602</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/1912.04300" target="_blank" rel="noopener">arXiv:1912.04300</a>
+                </div>
+              </li>
+              <li>
+                <span class="year">2023</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.1146/annurev-conmatphys-031620-101617" target="_blank" rel="noopener">Quantum Many-Body Scars: A Quasiparticle Perspective</a>
+                  <span>A. Chandran, <b>T. Iadecola</b>, V. Khemani, R. Moessner</span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Annual Review of Condensed Matter Physics <b>14</b>, 443</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/2206.11528" target="_blank" rel="noopener">arXiv:2206.11528</a>
+                </div>
+              </li>
+              <li class="collaboration">
+                <p class="partner">Experimental collaboration with Hannes Bernien’s group</p>
+                <span class="year">2026</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://arxiv.org/pdf/2601.16257" target="_blank" rel="noopener">Quantum Cellular Automata on a Dual-Species Rydberg Processor</a>
+                  <span>R. White, V. Ramesh, A. Impertro, S. Anand, F. Cesa, G. Giudici, <b>T. Iadecola</b>, H. Pichler, H. Bernien</span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Preprint</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/2601.16257" target="_blank" rel="noopener">arXiv:2601.16257</a>
+                </div>
+              </li>
+              <li>
+                <span class="year">2026</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.1103/n516-psj5" target="_blank" rel="noopener">Symmetry Fragmentation</a>
+                  <span><b>T. Iadecola</b></span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Physical Review Letters <b>136</b>, 100401</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/2510.06333" target="_blank" rel="noopener">arXiv:2510.06333</a>
+                </div>
+              </li>
+            </ul>
+          </section>
+          <section class="papers" id="papers-feedback" aria-label="Papers on adaptive quantum circuits">
+            <h3>Adaptive quantum circuits</h3>
+            <ul>
+              <li>
+                <span class="year">2023</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.1103/PhysRevLett.131.060403" target="_blank" rel="noopener">Measurement and Feedback Driven Entanglement Transition in the Probabilistic Control of Chaos</a>
+                  <span><b>T. Iadecola</b>, S. Ganeshan, J. H. Pixley, J. H. Wilson</span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Physical Review Letters <b>131</b>, 060403</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/2207.12415" target="_blank" rel="noopener">arXiv:2207.12415</a>
+                </div>
+              </li>
+              <li>
+                <span class="year">2025</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.1103/PRXQuantum.6.010351" target="_blank" rel="noopener">Concomitant Entanglement and Control Criticality Driven by Collective Measurements</a>
+                  <span><b>T. Iadecola</b>, J. H. Wilson, J. H. Pixley</span>
+                </div>
+                <div class="sources">
+                  <span class="journal">PRX Quantum <b>6</b>, 010351</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/2409.06780" target="_blank" rel="noopener">arXiv:2409.06780</a>
+                </div>
+              </li>
+              <li class="collaboration">
+                <p class="partner">Experimental collaboration with IBM Quantum</p>
+                <span class="year">2026</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.1038/s41567-026-03470-6" target="_blank" rel="noopener">Order from chaos with adaptive circuits on quantum hardware</a>
+                  <span>B. Pokharel, H. Pan, K. Aziz, L. C. G. Govia, S. Ganeshan, <b>T. Iadecola</b>, J. H. Wilson, B. A. Jones, A. Deshpande, J. H. Pixley, M. Takita</span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Nature Physics · 9 October</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/2509.18259" target="_blank" rel="noopener">arXiv:2509.18259</a>
+                </div>
+              </li>
+            </ul>
+          </section>
+          <section class="papers" id="papers-simulation" aria-label="Quantum simulation papers">
+            <h3>Quantum simulation</h3>
+            <ul>
+              <li>
+                <span class="year">2023</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.1103/PhysRevResearch.5.033224" target="_blank" rel="noopener">Variational microcanonical estimator</a>
+                  <span>K. Pollock, P. P. Orth, <b>T. Iadecola</b></span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Physical Review Research <b>5</b>, 033224</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/2301.04129" target="_blank" rel="noopener">arXiv:2301.04129</a>
+                </div>
+              </li>
+              <li>
+                <span class="year">2023</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.22331/q-2023-11-07-1171" target="_blank" rel="noopener">Preparing quantum many-body scar states on quantum computers</a>
+                  <span>E. J. Gustafson, A. C. Y. Li, A. Khan, J. Kim, D. M. Kurkcuoglu, M. S. Alam, P. P. Orth, A. Rahmani, <b>T. Iadecola</b></span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Quantum <b>7</b>, 1171</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/2301.08226" target="_blank" rel="noopener">arXiv:2301.08226</a>
+                </div>
+              </li>
+              <li>
+                <span class="year">2024</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.22331/q-2024-12-03-1545" target="_blank" rel="noopener">Problem-tailored Simulation of Energy Transport on Noisy Quantum Computers</a>
+                  <span>I.-C. Chen, K. Pollock, Y.-X. Yao, P. P. Orth, <b>T. Iadecola</b></span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Quantum <b>8</b>, 1545</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/2310.03924" target="_blank" rel="noopener">arXiv:2310.03924</a>
+                </div>
+              </li>
+              <li class="collaboration">
+                <p class="partner">Experimental collaboration with Haohua Wang’s group</p>
+                <span class="year">2025</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.1038/s41586-025-09476-z" target="_blank" rel="noopener">Topological prethermal strong zero modes on superconducting processors</a>
+                  <span>F. Jin, S. Jiang, X. Zhu, …, F. Machado, J. Kemp, <b>T. Iadecola</b>, N. Y. Yao, H. Wang, D.-L. Deng</span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Nature <b>645</b>, 626</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/2501.04688" target="_blank" rel="noopener">arXiv:2501.04688</a>
+                </div>
+              </li>
+            </ul>
+          </section>
+          <section class="papers" id="papers-topology" aria-label="Topological matter papers">
+            <h3>Topological matter</h3>
+            <ul>
+              <li>
+                <span class="year">2019</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.1103/PhysRevB.99.125132" target="_blank" rel="noopener">Braiding and gapped boundaries in fracton topological phases</a>
+                  <span>D. Bulmash, <b>T. Iadecola</b></span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Physical Review B <b>99</b>, 125132</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/1810.00012" target="_blank" rel="noopener">arXiv:1810.00012</a>
+                </div>
+              </li>
+              <li class="collaboration">
+                <p class="partner">Experimental collaboration with Mikael Rechtsman’s group</p>
+                <span class="year">2020</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.1038/s41567-020-1007-5" target="_blank" rel="noopener">Braiding photonic topological zero modes</a>
+                  <span>J. Noh, T. Schuster, <b>T. Iadecola</b>, S. Huang, M. Wang, K. P. Chen, C. Chamon, M. C. Rechtsman</span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Nature Physics <b>16</b>, 989</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/1907.03208" target="_blank" rel="noopener">arXiv:1907.03208</a>
+                </div>
+              </li>
+              <li>
+                <span class="year">2021</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.1103/PhysRevB.103.205301" target="_blank" rel="noopener">Planar <i>p</i>-string condensation: Chiral fracton phases from fractional quantum Hall layers and beyond</a>
+                  <span>J. Sullivan, <b>T. Iadecola</b>, D. J. Williamson</span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Physical Review B <b>103</b>, 205301</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/2010.15127" target="_blank" rel="noopener">arXiv:2010.15127</a>
+                </div>
+              </li>
+              <li>
+                <span class="year">2024</span>
+                <div class="citation">
+                  <a class="paper-title" href="https://doi.org/10.1103/PhysRevLett.132.136601" target="_blank" rel="noopener">Floquet Insulators and Lattice Fermions</a>
+                  <span><b>T. Iadecola</b>, S. Sen, L. Sivertsen</span>
+                </div>
+                <div class="sources">
+                  <span class="journal">Physical Review Letters <b>132</b>, 136601</span>
+                  <a class="arxiv" href="https://arxiv.org/abs/2306.16463" target="_blank" rel="noopener">arXiv:2306.16463</a>
+                </div>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="width profile section" aria-labelledby="profile-title">
+      <img width="920" height="887" src="assets/thomas-iadecola.webp" loading="lazy" alt="Thomas Iadecola in front of a chalkboard">
+      <div>
+        <div class="eyebrow">Principal investigator</div>
+        <h2 id="profile-title">Thomas Iadecola</h2>
+        <p>Thomas Iadecola is an associate professor of physics at Penn State. His research connects condensed matter theory and quantum information. In 2022, he received an NSF CAREER award for his work on coherent dynamics in quantum many-body systems.</p>
+        <p>He received his Ph.D. in physics from Boston University in 2017 and was a theoretical postdoctoral fellow at the Joint Quantum Institute at the University of Maryland. Before joining Penn State in 2025, he was on the faculty at Iowa State University and a scientist at Ames National Laboratory.</p>
+        <nav class="profile-links" aria-label="Research profiles and affiliations">
+          <div class="research-profiles">
+            <a class="text-link" href="https://scholar.google.com/citations?hl=en&amp;user=MR8ZnGYAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+            <a class="text-link" href="https://orcid.org/0000-0002-5145-6441" target="_blank" rel="noopener">ORCID</a>
+          </div>
+          <div class="affiliations">
+            <a class="text-link" href="https://science.psu.edu/physics" target="_blank" rel="noopener">Penn State Physics</a>
+            <a class="text-link" href="https://icds.psu.edu/" target="_blank" rel="noopener" aria-label="ICDS, Institute for Computational and Data Sciences">ICDS</a>
+            <a class="text-link" href="https://www.mri.psu.edu/" target="_blank" rel="noopener">Materials Research Institute</a>
+            <a class="text-link" href="https://sqmscenter.fnal.gov/" target="_blank" rel="noopener" aria-label="SQMS, Superconducting Quantum Materials and Systems Center">SQMS</a>
+          </div>
+        </nav>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="width">
+      <a class="brand" href="#top"><img src="assets/sector.svg" width="36" height="36" alt="">Iadecola Group</a>
+      <address><a href="https://science.psu.edu/physics">Department of Physics</a><span>Penn State University</span><span>University Park, PA</span></address>
+    </div>
+  </footer>
+  <dialog id="figure-viewer" aria-labelledby="figure-title">
+    <div class="viewer-head">
+      <h3 id="figure-title"></h3>
+      <button type="button" class="close" aria-label="Close figure" autofocus><svg aria-hidden="true" class="icon"><use href="#close"/></svg></button>
+    </div>
+    <figure>
+      <div class="full-figure"><img alt=""></div>
+      <figcaption>
+        <p id="caption"></p>
+        <a id="source" class="text-link" target="_blank" rel="noopener"></a>
+      </figcaption>
+    </figure>
+  </dialog>
+</body>
+</html>
